@@ -1,0 +1,354 @@
+# Source: "The Road to Dead God" (infographic, Repentance)
+# Image: https://media.redd.it/v1/035EQs9YHEr4Xg9TN4iXJf.jpg?v=M (1440x28395), shared on r/bindingofisaac.
+# Author: u/imivani (https://www.reddit.com/user/imivani/), credited in the Reddit post. Image footer: "Game art · The Binding of Isaac / Unlocks · Isaac Wiki".
+# Literal transcript. Step format: number | route | note | rewards separated by ";"
+
+THE ROAD TO DEAD GOD — Repentance / fresh save > 637 secrets / 274 steps
+Legend: follow the red numbers from top to bottom. Gold labels = challenge number. Each reward sits under its route. Right-hand side = while you play.
+
+## SECTION: START HERE — Count every heart win. Play the challenges between runs as they open. (steps 1–13)
+1 | Isaac -> Mom | unseeded hard run | The Womb; Harbingers + Cube of Meat
+2 | Challenge #2 -> High Brow | | Rune of Jera
+3 | Mom's Heart -> 3 total wins | | Eden; Rubber Cement; Transcendence
+4 | Challenge #17 -> Waka Waka | | Death's Touch
+5 | Challenge #6 -> Solar System | 3 heart wins | Rune of Perthro
+6 | Any character -> 3 devil deals in one run | skip if already unlocked | Azazel
+7 | Azazel -> Ultra Greed | donate after the win | Lilith
+8 | Challenge #18 -> The Host | | Tech.5
+9 | Challenge #10 -> Cursed! | unlock Magdalene | Credit Card
+10 | Mom's Heart -> 9 total wins | | Wire Coat Hanger; Everything Is Terrible; Ipecac; Experimental Treatment; A Quarter; Dr. Fetus
+11 | Challenge #9 -> Demo Man | 9 heart wins | Chaos Card
+12 | Mom's Heart -> 11 total wins | ??? and Blue Womb at 10 | ??? + Blue Womb; It Lives! + Burning Basement
+== BANNER It Lives! — The beam leads to Cathedral. The trapdoor leads to Sheol.
+13 | Challenge #23 -> Blue Bomber | 11 heart wins + 10 tinted rocks | Golden Bomb
+
+SIDE Unlock as you play (during the heart runs): Magdalene · 7 red heart containers | Cain · hold 55 coins | Eve · 2 floors without picking up hearts | Samson · 2 floors without damage | Azazel · 3 devil deals in one run | Lazarus · have 4 soul hearts
+SIDE Daily challenges: 31 attempts → Dedication / Horf! | 7 wins → Broken Modem | 5 wins in a row → The Marathon / Cracked Crown (you can skip days)
+SIDE Shop donation machine (donate spare coins from the first run onward): 10 Blue Map | 20 Store Upgrade lv.1 | 50 There's Options | 100 Store Upgrade lv.2 | 150 Black Candle | 200 Store Upgrade lv.3 | 400 Red Candle | 600 Store Upgrade lv.4 | 900 Blue Candle | 999 Stop Watch
+
+## SECTION: OPEN THE ROUTES — Alternate up and down for both photos. Take early exits and count those wins too. (steps 14–41)
+14 | ??? -> Isaac | UP 1/5 · Isaac starts with the D6 | The D6; Dead Baby
+15 | Isaac -> Satan | DOWN 1/5 | Mom's Knife; Lost Baby; Judas
+16 | Azazel -> Isaac | UP 2/5 | Satanic Bible; Begotten Baby
+17 | ??? -> Satan | DOWN 2/5 | Forget Me Now
+18 | Eden -> Isaac | UP 3/5 | Blank Card; Glitch Baby
+19 | Judas -> Satan | DOWN 3/5 | Shadow Baby; Judas' Tongue
+20 | Lazarus -> Isaac | UP 4/5 · no deaths through It Lives! on hard | Bethany; Wrapped Baby; Lazarus' Rags
+21 | Eve -> Satan | DOWN 4/5 | Crow Baby; Razor Blade
+22 | Magdalene -> Isaac | UP 5/5 | The Polaroid; Cute Baby; The Relic; Brains!; Pong
+23 | Azazel -> Satan | DOWN 5/5 | The Negative; Daemon's Tail
+== BANNER The Polaroid + The Negative — Take the Polaroid for the Chest or the Negative for the Dark Room.
+24 | Isaac -> Boss Rush -> Hush -> Isaac -> ??? | Polaroid · go up after Hush | Isaac's Head; Farting Baby; Isaac's Tears; The D20; Angels; The Void
+25 | Isaac -> both angel key pieces | keep going to The Lamb this run | Dad's Key; Filigree Feather
+26 | Isaac -> Satan -> The Lamb -> Mega Satan | Negative · beat The Lamb first | Missing Poster; Cry Baby; Golden God!; The Forgotten Quest; Apollyon
+27 | Missing Poster -> Sacrifice Room | die on the spikes while holding it | The Lost
+28 | Lilith -> Boss Rush -> Hush -> Delirium | | Incubus; Goat Head Baby; Immaculate Conception; Euthanasia; Delirious; Lil Delirium
+29 | Azazel -> Boss Rush -> Hush -> Delirium | third Hush win | Maw of the Void; The Nail; Dark Prince's Crown; A Secret Exit
+== BANNER A Secret Exit — Three Hush wins open the alternate path to Mother.
+30 | Azazel -> Isaac -> ??? -> Mega Satan | Polaroid + both keys | Abaddon; Black Baby
+
+SIDE Take the available exit: UP · Cathedral — take the beam and beat Isaac five times for the Polaroid. DOWN · Sheol — take the trapdoor and beat Satan five times for the Negative. COUNT EARLY WINS — the order on the left assumes you start at zero; take an early exit even if it breaks the pattern; skip any marks you already have.
+SIDE Two timers: BEFORE 20:00 beat Mom and enter Boss Rush. BEFORE 30:00 beat It Lives! and enter the Blue Womb; take a Hush win whenever the run is strong enough. MISSED A TIMER? keep the marks you can get, split the rest across later runs.
+SIDE Both photos in hand: CHEST — take the Polaroid after Mom, beat Isaac and open the chest, defeat ??? to unlock the Angels. DARK ROOM — take the Negative after Mom, beat Satan and enter the big chest, beat The Lamb before Mega Satan. MEGA SATAN — bomb each angel statue and defeat the angel for a key piece; open the gold door after your route boss.
+SIDE Find The Lost: AFTER THE LAMB — Isaac unlocks Missing Poster by beating The Lamb; on any later run, take it into a Sacrifice Room and die on the spikes while holding it. KEEP GOING — skip Lost runs until it drops.
+SIDE Reach Mother: DOWNPOUR II — touch the white fire, cross the mirror, take Knife Piece 1 in the treasure room and return. MINES II — press three yellow buttons, ride the minecart, grab Knife Piece 2 and escape. MAUSOLEUM II — beat Mom, use the knife on the red door, beat the Heart and head to Corpse.
+31 | Bethany -> Corpse -> Mother | both knife pieces | Revelation; Jacob & Esau; A Strange Door; Isaac's Awakening; Seeing Double; Rotten Heart
+== BANNER A Strange Door — After Mother, the ascent to Home is available.
+32 | Jacob & Esau -> Isaac -> ??? -> Mega Satan | Polaroid + both keys | Birthright; Double Baby; The Stairway; Illusion Baby; Something Wicked This Way Comes!
+33 | Jacob & Esau -> Boss Rush -> Hush -> Delirium | | Rock Bottom; Vanishing Twin; Suplex!
+34 | Lilith -> Home -> Beast | open Mom's chest for Red Key | C Section; Tainted Lilith; Red Key
+35 | Isaac -> Home -> Beast | Cracked Key in the hall | Options?; Tainted Isaac
+36 | Tainted Isaac -> Home -> Beast | | Glitched Crown
+37 | Tainted Isaac -> Boss Rush -> Hush -> Delirium | | Spindown Dice; Soul of Isaac
+38 | Tainted Lilith -> Home -> Beast | | Twisted Pair
+39 | Tainted Isaac -> Greedier | needs 500 greed coins | The Stars?
+40 | Apollyon -> Greedier | needs 500 greed coins | Brown Nugget; Black Rune
+41 | Magdalene -> Boss Rush -> Hush -> Delirium | | Maggy's Bow; Purity; Eucharist
+
+SIDE Home + The Closet: DEPTHS II — bomb the marked skull for The Fool; take a photo after Mom, teleport out and use the photo at the Strange Door. FIRST CLIMB — take Dad's Note; open Mom's chest at Home; use Red Key on the red outline in the hall and touch the character inside. LATER CLIMBS — leave a trinket in a boss or treasure room; pick up the Cracked Key on the way back and use it in the hall.
+SIDE Greed donation machine (start with Azazel, rotate characters, donate after every win and switch to Greedier at 500): 2 Lucky Pennies | 14 Special Hanging Shopkeepers | 33 Wooden Nickel | 68 Cain holds Paperclip | 111 Everything Is Terrible 2!!! | 234 Special Shopkeepers | 439 Eve starts with Razor Blade (once unlocked) | 500 Greedier! | 666 Store Key | 879 Holy Mantle for The Lost | 999 Generosity | 1000 Keeper
+
+## SECTION: HIGH VALUE — If a character is locked, continue down the list and come back. Use strong runs for extra marks. (steps 42–80)
+42 | Samson -> Home -> Beast | | Empty Heart; Tainted Samson
+43 | Tainted Samson -> Isaac -> ??? -> Mega Satan | | Crane Game
+44 | Eden -> Home -> Beast | | Everything Jar; Tainted Eden; DELETE THIS
+45 | Tainted Eden -> Isaac -> ??? -> Mega Satan | | Wild Card; Something Icky
+46 | Challenge #33 -> Pokey Mans | 11 heart kills | Charged Key
+47 | Isaac -> Delirium | enter the Void | D Infinity
+48 | Keeper -> Isaac -> ??? -> Mega Satan | 1,000 greed coins | Super Greed Baby; Start with Wooden Nickel; Deep Pockets; Noose Baby; Something Wicked This Way Comes+!
+49 | Keeper -> Hush -> Delirium | skip Boss Rush for now | Third coin heart + Penny; Crooked Penny
+50 | Keeper -> Corpse -> Mother | | Keeper's Sack
+51 | The Lost -> Boss Rush -> Hush -> Delirium | aim for 879 greed coins | Holy Card; -0- Baby; The D100; Sworn Protector
+52 | Jacob & Esau -> Home -> Beast | | Friend Finder; Tainted Jacob; Red Redemption
+53 | Tainted Jacob -> Isaac -> ??? -> Mega Satan | | Golden Trinket
+
+SIDE Greedier shortcuts: AFTER 500 COINS — bring forward the Greedier runs for Lilith, Jacob & Esau or Judas if you need coins; Greedier also fills the normal Greed mark. 879 COINS — aim for Holy Mantle before The Lost. 1,000 COINS — skip Keeper until he opens; beat Isaac for Wooden Nickel, then Hush for his extra coin heart; save Boss Rush for later.
+SIDE Grab these early (take the opportunity whenever it appears): Blood Bag — use the blood donation machine 30 times | The Planetarium — take three star items in one run, such as zodiac signs | Member Card — spend 40+ coins in a single shop | Golden Razor — hold 99 coins, then spend them all in one run
+54 | The Lost -> Home -> Beast | | Hungry Soul; Tainted Lost
+55 | Tainted Lost -> Home -> Beast | | Sacred Orb
+56 | Tainted Lost -> Isaac -> ??? | Mega Satan can wait · PROGRESS: Kid's Drawing 2 of 4 bosses | (progress only)
+57 | Tainted Lost -> Satan -> The Lamb | | Kid's Drawing
+58 | Lazarus -> Home -> Beast | | Astral Projection; Tainted Lazarus
+59 | Tainted Lazarus -> Greedier | | Judgement?
+60 | Tainted Lazarus -> Boss Rush -> Hush -> Delirium | | Flip; Soul of Lazarus
+61 | Eve -> Home -> Beast | | Cracked Orb; Tainted Eve
+62 | Tainted Eve -> Isaac -> ??? -> Mega Satan | | Horse Pill
+63 | Cain -> Home -> Beast | | A Pound of Flesh; Tainted Cain; Cantripped!
+64 | Keeper -> Home -> Beast | | Keeper's Box; Tainted Keeper
+65 | Tainted Keeper -> Isaac -> ??? -> Mega Satan | | Golden Penny
+66 | Tainted Cain -> Isaac -> ??? -> Mega Satan | | Gold Pill
+67 | Jacob & Esau -> Satan -> The Lamb | | Red Stew; Damocles
+68 | The Lost -> Satan -> The Lamb | | The Mind; The Soul
+69 | The Lost -> Isaac -> ??? -> Mega Satan | | Isaac's Heart; The Body; White Baby
+70 | The Lost -> Corpse -> Mother | | Lost Soul
+71 | The Lost -> Greedier | | Godhead; Zodiac; Dad's Lost Coin
+== BANNER Godhead — Check all 12 red marks on The Lost, including Greedier.
+72 | Challenge #8 -> Cat Got Your Tongue | as soon as you become Guppy | Rune of Algiz
+73 | Apollyon -> Home -> Beast | | Worm Friend; Tainted Apollyon
+74 | Tainted Apollyon -> Home -> Beast | | Echo Chamber
+75 | Lilith -> Isaac -> ??? -> Mega Satan | | Rune Bag; Cambion Conception; Big Baby
+76 | Lilith -> Satan -> The Lamb | | Serpent's Kiss; Succubus
+77 | Tainted Lilith -> Boss Rush -> Hush -> Delirium | | Gello; Soul of Lilith
+78 | Tainted Isaac -> Isaac -> ??? -> Mega Satan | | Mega Chest
+79 | Stop Watch + Broken Watch -> one run | | Era Walk
+
+SIDE Grab these early (cont.): Mr. Mega — destroy 10 tinted rocks | Plum Flute — let Baby Plum escape | Forgotten Lullaby — bomb the Siren's skull after the fight | Brimstone Bombs — break the minecart, then kill Hornfel before he escapes
+SIDE Kid's Drawing: AS TAINTED LOST — beat Isaac, ???, Satan and The Lamb; the trinket counts as one Guppy item while held. STRONG RUN? — beat Mega Satan now if you can; otherwise leave him for later.
+SIDE Become Guppy: play Cat Got Your Tongue as soon as it opens. Guppy's Hairball — become Guppy to open Challenge #8.
+SIDE No damage (clear the entire chapter without a hit): Basement Boy + Sprinkler — chapter 1 | Spelunker Boy + Telekinesis — chapter 2 | Dark Boy + Leprosy — chapter 3 | Mama's Boy + Pop! — chapter 4 | Dead Boy — chapter 6
+SIDE Keep counting heart kills (accumulate during regular runs): Heart 16 Flooded Caves | Heart 21 Dank Depths | ...
+80 | Challenge #15 -> Slow Roll | | Swallowed Penny
+SIDE Keep counting heart kills (cont.): Heart 30 Scarred Womb
+
+## SECTION: BUILD OUT THE POOLS — Take the laps after a good Lamb fight. Pick up new items even if you swap them out. (steps 81–113)
+81 | The Lamb -> 3 victory laps | start lap four for Rerun | Gulp!; Butter!; Rerun
+82 | Lazarus -> Satan -> The Lamb | | Broken Ankh; Pandora's Box
+83 | Pandora's Box -> Dark Room | use the box there on a later run | Moving Box
+84 | Challenge #21 -> XXXXXXXXL | | Golden Heart
+85 | Bethany -> Isaac -> ??? -> Mega Satan | | Wisp Baby; Book of Virtues; Blessed Penny; Glowing Baby
+86 | Bethany -> Boss Rush -> Hush -> Delirium | | Beth's Faith; Divine Intervention; Star of Bethlehem
+87 | Jacob & Esau -> Greedier | | Inner Child; Genesis
+88 | Lilith -> Greedier | | Box of Friends; Duality
+89 | Bethany -> Home -> Beast | | Jar of Wisps; Tainted Bethany
+90 | Tainted Bethany -> Boss Rush -> Hush -> Delirium | | Lemegeton; Soul of Bethany
+91 | Magdalene -> Home -> Beast | | Candy Heart; Tainted Magdalene
+92 | Tainted Magdalene -> Greedier | | The Lovers?
+93 | Judas -> Satan -> The Lamb | | Curved Horn
+94 | Mom's Shovel -> Dark Room grave | dig up the grave | The Forgotten; Bone Hearts
+95 | The Forgotten -> Home -> Beast | | Spirit Shackles; Tainted Forgotten; Hot Potato
+96 | Tainted Forgotten -> Isaac -> ??? -> Mega Satan | | Golden Battery
+97 | Tainted Forgotten -> Home -> Beast | | Isaac's Tomb
+98 | Challenge #19 -> The Family Man | both key pieces in one run + It Lives! | Epic Fetus
+99 | Challenge #39 -> Isaac's Awakening | defeat Mother | Spirit Sword
+100 | Challenge #32 -> April's Fool | | Maggy gets a Full Health pill
+101 | Judas -> Greedier | | My Shadow; Eye of Belial
+102 | Judas -> Boss Rush -> Hush -> Delirium | | Judas' Shadow; Betrayal; Shade
+103 | Eden -> Boss Rush -> Hush -> Delirium | | Undefined; Eden's Blessing; Eden's Soul
+104 | Cain -> Corpse -> Mother | | Guppy's Eye
+105 | ??? -> Corpse -> Mother | | Eternal D6
+
+SIDE Victory laps: AFTER THE LAMB — take a lap on a strong run; finish one for Gulp!, two for Butter! and start the fourth for Rerun. NORMAL MARKS — return to regular runs for other unlocks.
+SIDE The Forgotten: FIRST MINUTE — beat the first floor boss in under a minute; bomb the starting room and pick up the Broken Shovel. BOSS RUSH — keep the shovel; finish Boss Rush to get the other half. DARK ROOM — use Mom's Shovel on the grave to unlock The Forgotten and Bone Hearts.
+SIDE One-run combinations (look for these items together): Super Bandage — build level 4 Bandage Girl in one run | Super Meat Boy — build level 4 Meat Boy in one run | The Parasite — take two dead items in one run | Mom's Contact — get three Yes Mother? items in one run | Little Baggy — take two syringe items in one run | Lord of the Flies + Angry Fly — become Beelzebub | Blinding Baby — use Blank Card while holding XIX - The Sun | Buddy in a Box — pick up 5 familiars in one run | Huge Growth — grow to triple your starting size | Jumper Cables — ...
+106 | Challenge #43 -> Cantripped | unlock Tainted Cain | Justice?
+107 | Judas -> Home -> Beast | | Redemption; Tainted Judas
+108 | Tainted Judas -> Boss Rush -> Hush -> Delirium | | Dark Arts; Soul of Judas
+109 | Tainted Judas -> Isaac -> ??? -> Mega Satan | | Black Sack
+110 | Tainted Bethany -> Isaac -> ??? -> Mega Satan | | Confessional
+111 | Challenge #37 -> Bloody Mary | Bethany + Blood Bag + It Lives! | Sigil of Baphomet
+112 | Challenge #5 -> The Tank | unlock Magdalene | Rune of Ansuz
+113 | Challenge #3 -> Head Trauma | | Rune of Ehwaz
+
+SIDE One-run combinations (cont.): Jumper Cables — pick up two battery items in one run | Technology Zero — take two technology items in one run | Schoolbag — visit six shops in one run | Extension Cord — collect The Battery, 9 Volt and Car Battery | Marbles — use Gulp! five times in one run
+
+## SECTION: FILL IN THE MARKS — Finish the regular characters first. Bundle bosses whenever you have the time and the keys. (steps 114–237)
+114 | Challenge #14 -> It's in the Cards | | SMB Super Fan
+115 | Eve -> Boss Rush -> Hush -> Delirium | | Eve's Mascara; Athame; Dull Razor
+116 | Eve -> Isaac -> ??? -> Mega Satan | | Eve's Bird Foot; Sacrificial Dagger; Lil' Baby
+117 | Challenge #4 -> Darkness Falls | beat ??? as Eve + unlock It Lives! | Rune of Dagaz
+118 | The Forgotten -> Boss Rush -> Hush -> Delirium | | Marrow; Divorce Papers; Hallowed Ground; Book of the Dead
+119 | Azazel -> Home -> Beast | | Lil Abaddon; Tainted Azazel
+120 | Tainted Azazel -> Boss Rush -> Hush -> Delirium | | Hemoptysis; Soul of Azazel
+121 | Tainted Eden -> Greedier | | The World?
+122 | ??? -> Home -> Beast | | Montezuma's Revenge; Tainted ???
+123 | Tainted Keeper -> Boss Rush -> Hush -> Delirium | | Keeper's Kin; Soul of the Keeper
+124 | Tainted Lilith -> Isaac -> ??? -> Mega Satan | | Fool's Gold
+125 | Tainted Lilith -> Satan -> The Lamb | | The Twins
+126 | Tainted Keeper -> Satan -> The Lamb | | Keeper's Bargain
+127 | Keeper -> Satan -> The Lamb | | Start with Store Key; Karma
+128 | Keeper -> Greedier | | Rib of Greed; Eye of Greed
+129 | Apollyon -> Boss Rush -> Hush -> Delirium | | Smelter; Locust of Conquest; Hushy; Void
+130 | Magdalene -> Satan -> The Lamb | | Guardian Angel; Maggy's Faith
+131 | Bethany -> Satan -> The Lamb | | Urn of Souls; Alabaster Box; Baptism by Fire
+
+SIDE Along the way (check these off on regular runs): The Book of Revelations — beat a Harbinger | Monstro's Tooth — beat chapter 1 | Lil' Chubby — beat chapter 2 | Loki's Horns — beat Lokii | Little Gish — beat Gish | Little Steven — beat Steven | Little C.H.A.D. — beat C.H.A.D. | A Halo — use The Bible on Mom or her Heart | The Left Hand — beat Ultra Pride or beat ??? as Judas | Head of Krampus — beat Krampus
+132 | Challenge #38 -> Baptism by Fire | Bethany + It Lives! + Urn of Souls + Maggy's Faith | Purgatory
+133 | Challenge #22 -> SPEED! | | Get Out of Jail Free Card
+134 | Magdalene -> Greedier | | Censer; Glyph of Balance
+135 | Cain -> Isaac -> ??? -> Mega Satan | | Glass Baby; A Bag of Pennies; Cain's Eye; Green Baby; Pay to Play
+136 | Challenge #24 -> PAY TO PLAY | Cain beats Isaac + 10 tinted rocks | Percs! + Addicted!
+137 | Azazel -> Corpse -> Mother | | Devil's Crown
+138 | Tainted Isaac -> Corpse -> Mother | | Dice Bag
+139 | Tainted Isaac -> Satan -> The Lamb | | Mom's Lock
+140 | Isaac -> Greedier | | Lil' Chest; D1
+141 | Tainted Magdalene -> Boss Rush -> Hush -> Delirium | | Hypercoagulation; Soul of Magdalene
+142 | Tainted Magdalene -> Isaac -> ??? -> Mega Satan | | Queen of Hearts
+143 | Tainted Lazarus -> Isaac -> ??? -> Mega Satan | | Wooden Chest
+144 | Tainted ??? -> Greedier | | The Emperor?
+145 | Tainted ??? -> Isaac -> ??? -> Mega Satan | | Charming Poop
+146 | Tainted Judas -> Greedier | | The Magician?
+147 | Tainted Lost -> Boss Rush -> Hush -> Delirium | | Ghost Bombs; Soul of the Lost
+148 | Tainted Lost -> Corpse -> Mother | | Crystal Key
+149 | Tainted Keeper -> Greedier | | The Hanged Man?
+150 | Tainted Bethany -> Greedier | | The Hierophant?
+151 | Samson -> Boss Rush -> Hush -> Delirium | | Fighting Baby; Samson's Chains; Blind Rage; Bloody Crown
+152 | Samson -> Isaac -> ??? -> Mega Satan | | Bloody Lust; Bloody Penny; Rage Baby
+153 | Samson -> Satan -> The Lamb | | Blood Rights; Samson's Lock
+154 | Samson -> Corpse -> Mother | | Bloody Gust
+155 | Samson -> Greedier | | Lusty Blood; Stem Cell; Revenge Baby
+156 | Challenge #29 -> Onan's Streak | unlock Judas and It Lives! | Kidney Stone
+157 | Challenge #16 -> Computer Savvy | | Robo-Baby 2.0
+158 | Challenge #12 -> When Life Gives You Lemons | | Card Against Humanity
+
+SIDE Along the way (cont.): Bozo — destroy 5 rainbow poops | Flat Stone — pick up Rubber Cement five times | Wooden Cross — sleep in a bed | Rotten Penny — have 20 blue flies at the same time | Charged Penny — get five item payouts from Battery Bums
+SIDE One-run setups (use these opportunities when they appear): Lachryphagy — get ten tears upgrades in one run | Lil Spewer — die to your own poison explosion, such as Ipecac | Mystery Egg — 3 charmed enemies, 1 room | Baby-Bender — use The Magician with homing tears
+SIDE More floors (clear the required boss sets): The Cellar — defeat every required Basement boss | The Catacombs — defeat every required Caves boss | The Necropolis — defeat every required Depths boss
+159 | Challenge #1 -> Pitch Black | | Rune of Hagalaz
+160 | Challenge #30 -> The Guardian | | Blank Rune
+161 | Challenge #13 -> BEANS! | | Burnt Penny
+162 | Challenge #31 -> Backasswards | Mega Satan + The Negative | Lazarus starts with Anemic
+163 | Challenge #26 -> I RULE! | Mega Satan + The Negative | Poker Chip
+164 | Challenge #28 -> PRIDE DAY! | | D8
+165 | Challenge #27 -> BRAINS! | unlock The Polaroid | Stud Finder
+166 | Challenge #35 -> PONG | unlock The Polaroid | Greed's Gullet
+167 | Challenge #40 -> Seeing Double | unlock Jacob & Esau | Broken Glasses
+168 | Challenge #45 -> DELETE THIS | unlock Tainted Eden | Temperance?
+169 | Challenge #36 -> Scat Man | | Dirty Mind
+170 | Challenge #41 -> Pica Run | It Lives! + Marbles | Ice Cube
+171 | Challenge #42 -> Hot Potato | unlock Tainted Forgotten | The Chariot?
+172 | Challenge #44 -> Red Redemption | unlock Tainted Jacob | The Hermit?
+173 | Cain -> Boss Rush -> Hush -> Delirium | | Cain's Other Eye; D12; Silver Dollar
+174 | Cain -> Satan -> The Lamb | | A Bag of Bombs; Abel
+175 | Cain -> Greedier | | Evil Eye; Sack of Sacks; Picky Baby
+176 | Judas -> Isaac -> ??? -> Mega Satan | | Guillotine; Brown Baby
+177 | Judas -> Corpse -> Mother | | Akeldama; Belial Baby
+178 | ??? -> Boss Rush -> Hush -> Delirium | | ???'s Only Friend; Fate's Reward; King Baby
+179 | ??? -> Isaac -> ??? -> Mega Satan | | Fate; Blue Baby
+180 | ??? -> Satan -> The Lamb | | ???'s Soul
+181 | ??? -> Greedier | | Cracked Dice; Meconium; Hive Baby
+182 | Eve -> Satan -> The Lamb | | Black Lipstick
+183 | Eve -> Corpse -> Mother | | Bird Cage
+184 | Eve -> Greedier | | Black Feather; Crow Heart; Whore Baby
+185 | Azazel -> Satan -> The Lamb | | Demon Baby
+
+SIDE More floors (cont.): Dross — beat all bosses in Downpour | Ashpit — beat all bosses in Mines | Gehenna — beat all bosses in Mausoleum
+SIDE Breakable objects (count these across runs): The Small Rock — destroy 100 tinted rocks | Lucky Rock — destroy 100 rocks | Mystery Gift — destroy 500 rocks | Butter Bean — destroy 100 poops | Lucky Toe — blow up 20 shopkeepers | The D4 — blow up 30 slot machines | Door Stop — blow up doors and secret room walls 50 times
+SIDE Chapters + enemies (revisit floors for missing bosses): Something From The Future — beat Basement 40 times | Something Cute — beat chapter 2 30 times | Something Sticky — beat chapter 3 20 times
+186 | Azazel -> Greedier | | Bat Wing; Sucky Baby
+187 | Lazarus -> Corpse -> Mother | | Tinytoma
+188 | Lazarus -> Isaac -> ??? -> Mega Satan | | Store Credit; Long Baby
+189 | Lazarus -> Greedier | | Key Bum; Plan C
+190 | Eden -> Isaac -> ??? -> Mega Satan | | Mysterious Paper; Yellow Baby
+191 | Eden -> Satan -> The Lamb | | Book of Secrets; Mystery Sack
+192 | Eden -> Greedier | | GB Bug; Metronome
+193 | Eden -> Corpse -> Mother | | 'M; Cracked Baby
+194 | Lilith -> Corpse -> Mother | | Blood Puppy; Dark Baby
+195 | Apollyon -> Isaac -> ??? -> Mega Satan | | Locust of Wrath; Locust of Famine; Mort Baby
+196 | Apollyon -> Satan -> The Lamb | | Locust of Pestilence; Locust of Death
+197 | Apollyon -> Corpse -> Mother | | Lil Portal; Apollyon Baby
+198 | The Forgotten -> Isaac -> ??? -> Mega Satan | | Slipped Rib; Jaw Bone; Bound Baby
+199 | The Forgotten -> Satan -> The Lamb | | Pointy Rib; Brittle Bones
+200 | The Forgotten -> Corpse -> Mother | | Bone Spurs
+201 | The Forgotten -> Greedier | | Finger Bone; Dad's Ring; Bone Baby
+202 | Bethany -> Greedier | | Soul Locket; Vade Retro; Hope Baby
+203 | Jacob & Esau -> Corpse -> Mother | | Magic Skin; Solomon's Baby
+204 | Magdalene -> Isaac -> ??? -> Mega Satan | | Celtic Cross; Red Baby; Mega Blast
+205 | Isaac -> Corpse -> Mother | | Meat Cleaver; Buddy Baby
+206 | Lazarus -> Boss Rush -> Hush -> Delirium | | Missing No.; Empty Vessel; Compound Fracture; Dripping Baby
+207 | Keeper -> Boss Rush | | Sticky Nickels; Sale Baby
+208 | Magdalene -> Corpse -> Mother | | Mega Mush; Yuck Heart; Colorful Baby
+== BANNER Mega Mush — Every regular character needs all 12 hard marks.
+209 | Tainted Cain -> Boss Rush -> Hush -> Delirium | | Bag of Crafting; Soul of Cain
+210 | Tainted Cain -> Greedier | | Wheel of Fortune?
+211 | Tainted Cain -> Satan -> The Lamb | | Gilded Key
+
+SIDE Chapters + enemies (cont.): The Book of Sin — beat all 7 deadly sins | Black Hole — beat 20 portals | Fast Bombs — beat Little Horn 20 times | 7 Seals — beat all 5 harbingers | Angelic Prism — beat an angel 10 times | Fruity Plum — beat Baby Plum 10 times | Old Capacitor — kill 10 Battery Bums
+SIDE Deals + purchases (keep totals across characters): A Forgotten Horseman — take 10 Angel Room items | Krampus — take 20 items from Devil Rooms | Death's List — take 25 deals with the devil | Trisagion — take 25 Angel Room items | Sacrificial Altar — take 50 devil deals | Coupon — make 50 purchases across shops, devil rooms or black markets
+212 | Tainted Cain -> Corpse -> Mother | | Lucky Sack
+213 | Tainted Cain -> Home -> Beast | | Blue Key
+214 | Tainted Judas -> Corpse -> Mother | | Number Magnet
+215 | Tainted Judas -> Satan -> The Lamb | | Your Soul
+216 | Tainted Judas -> Home -> Beast | | Sanguine Bond
+217 | Tainted ??? -> Satan -> The Lamb | | Dingle Berry
+218 | Tainted ??? -> Corpse -> Mother | | Ring Cap
+219 | Tainted ??? -> Home -> Beast | | The Swarm
+220 | Tainted Eve -> Satan -> The Lamb | | Strange Key
+221 | Tainted Eve -> Corpse -> Mother | | Lil Clot
+222 | Tainted Eve -> Home -> Beast | | Heartbreak
+223 | Tainted Eve -> Boss Rush -> Hush -> Delirium | | Sumptorium; Soul of Eve
+224 | Tainted Eve -> Greedier | | The Empress?
+225 | Tainted Samson -> Satan -> The Lamb | | Temporary Tattoo
+226 | Tainted Samson -> Corpse -> Mother | | Swallowed M80
+227 | Tainted Samson -> Home -> Beast | | Larynx
+228 | Tainted Samson -> Boss Rush -> Hush -> Delirium | | Berserk!; Soul of Samson
+229 | Tainted Samson -> Greedier | | Strength?
+230 | Tainted Azazel -> Satan -> The Lamb | PROGRESS: Wicked Crown 2 of 4 bosses | (progress only)
+231 | Tainted Azazel -> Corpse -> Mother | | Azazel's Stump
+232 | Tainted Azazel -> Home -> Beast | | Azazel's Rage
+233 | Tainted Azazel -> Greedier | | The Devil?
+234 | Tainted Lazarus -> Satan -> The Lamb | | Torn Pocket
+235 | Tainted Lazarus -> Home -> Beast | | Salvation
+236 | Tainted Eden -> Satan -> The Lamb | | Nuh Uh!
+237 | Tainted Eden -> Corpse -> Mother | | Modeling Clay
+
+SIDE Other counters (check the remaining secrets): A Gamekid — visit ten arcades | The Necronomicon — use XIII - Death 4 times | Counterfeit Penny — play Shell Game or Hell Game 100 times | Hairpin — recharge using Lil' Batteries 20 times | Ancient Recall — use cards and runes 20 times | Mr. ME! — open 20 locked chests | Haemolacria — acquire Blood Clot 10 times | Blanket — sleep in 10 beds
+SIDE Completion rewards: MEGA BLAST — beat Mega Satan with all 17 regular characters. MEGA MUSH — finish every hard mark with each regular character; Greedier fills the Greed mark.
+SIDE Tainted rewards: FOUR BOSSES — beat Isaac and ??? on the upper route, then Satan and The Lamb on the lower route; either pair can come first. SOUL STONES — finish Boss Rush and Hush with the same tainted character; separate runs count. REVERSED CARDS — a question mark after a tarot card means its reversed version; win Greedier to unlock it.
+
+## SECTION: THE FINAL STRETCH — Check every character, challenge and collectible. Save Ultra Hard for the last run. (steps 238–274)
+238 | Tainted Magdalene -> Satan -> The Lamb | | Holy Crown
+239 | Tainted Magdalene -> Corpse -> Mother | | Mother's Kiss
+240 | Tainted Magdalene -> Home -> Beast | | Belly Jelly
+241 | Tainted Lilith -> Corpse -> Mother | | Adoption Papers
+242 | Tainted Lilith -> Greedier | | The High Priestess?
+243 | Tainted Keeper -> Corpse -> Mother | | Cursed Penny
+244 | Tainted Keeper -> Home -> Beast | | Strawman
+245 | Tainted Apollyon -> Corpse -> Mother | | Apollyon's Best Friend
+246 | Tainted Forgotten -> Satan -> The Lamb | | Polished Bone
+247 | Tainted Forgotten -> Corpse -> Mother | | Hollow Heart
+248 | Tainted Bethany -> Satan -> The Lamb | | Expansion Pack
+249 | Tainted Bethany -> Corpse -> Mother | | Beth's Essence
+250 | Tainted Bethany -> Home -> Beast | | Vengeful Spirit
+251 | Tainted Jacob -> Satan -> The Lamb | | RC Remote
+252 | Tainted Jacob -> Corpse -> Mother | | Found Soul
+253 | Tainted Jacob -> Home -> Beast | | Esau Jr.
+254 | Tainted Lost -> Greedier | | The Fool?
+255 | Tainted Apollyon -> Boss Rush -> Hush -> Delirium | | Abyss; Soul of Apollyon
+256 | Tainted Apollyon -> Greedier | | The Tower?
+257 | Tainted Forgotten -> Boss Rush -> Hush -> Delirium | | Decap Attack; Soul of the Forgotten
+258 | Tainted Forgotten -> Greedier | | Death?
+259 | Tainted Jacob -> Boss Rush -> Hush -> Delirium | | Anima Sola; Soul of Jacob and Esau
+260 | Tainted Jacob -> Greedier | | The Sun? + The Moon?
+261 | Tainted ??? -> Boss Rush -> Hush -> Delirium | | IBS; Soul of ???
+262 | Tainted Lazarus -> Corpse -> Mother | | Torn Card
+263 | Tainted Apollyon -> Isaac -> ??? -> Mega Satan | | Rotten Beggar
+264 | Tainted Apollyon -> Satan -> The Lamb | | Cricket Leg
+265 | Tainted Azazel -> Isaac -> ??? -> Mega Satan | | Wicked Crown; Hell Game
+266 | Tainted Lost -> Mega Satan | skip if already cleared | Haunted Chest
+267 | Tainted Eden -> Home -> Beast | | TMTRAINER
+268 | Tainted Eden -> Boss Rush -> Hush -> Delirium | | Death Certificate; Corrupted Data; Soul of Eden
+== BANNER Death Certificate — All 34 characters need all 12 hard marks. Pick up Death Certificate too.
+269 | Challenge #20 -> Purist | | Rune of Berkano
+270 | Challenge #25 -> Have a Heart | | Re-Lax + ???
+271 | Challenge #11 -> Glass Cannon | beat #19 and Lokii; unlock Judas and It Lives! | Rules Card
+272 | Challenge #7 -> Suicide King | unlock Lazarus and It Lives! | Suicide King
+273 | Final check -> 635 / 637 secrets | only Ultra Hard and Dead God remain | VERIFY: all items collected + bestiary complete
+274 | Challenge #34 -> Ultra Hard | finish everything else first | Samson starts with Child's Heart
+== BANNER Dead God — 637 / 637 secrets · Repentance
+
+SIDE Last grinds (finish these before the final check): The Scissors — die 100 times across runs | Hat Trick! — get a 3-win streak | 5 Nights at Mom's — win five in a row with different characters | Sin Collector — complete the bestiary | ZIP! / Ace of Diamonds — Lamb under 20:00 | It's the Key / Ace of Spades — beat The Lamb without taking hearts, coins or bombs | Mr. Resetter! — reset seven times in a row (Switch/PS4: lose ten in a row) | Living on the Edge — finish a full chapter after Basement on half a heart | U Broke It! — 50 items in one run
+SIDE Finish the marks: TAINTED AZAZEL — beat Isaac and ??? for Wicked Crown after the lower route; beat Mega Satan for Hell Game. TAINTED LOST — skip Mega Satan if you cleared him earlier. DEATH CERTIFICATE — check all 34 characters for 12 red marks each; collect Death Certificate once it unlocks.
+SIDE Last challenges: GLASS CANNON — you need The Family Man, a Lokii kill, Judas and It Lives!. ULTRA HARD — The Negative and a Mega Satan win open it much earlier; leave it untouched until the final check.
+SIDE Before Ultra Hard: STATS > ITEMS — fill every square; unlocking an item alone does not count as collecting it. STATS > BESTIARY — finish any missing entries. DAILY RUNS — check Dedication, Broken Modem and The Marathon. STATS > SECRETS — check Platinum God, The Real Platinum God, 1001% and 1000000%; only Ultra Hard and Dead God should be missing.
+
+FOOTER: "The Road to Dead God · Repentance" — "Game art · The Binding of Isaac / Unlocks · Isaac Wiki". Author credited in the Reddit post: u/imivani.

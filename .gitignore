@@ -1,0 +1,31 @@
+# Secrets and local files: never in the repository
+.env
+*.env
+!*.env.example
+*.pem
+*.key
+id_*
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.obsidian/workspace*.json
+
+# Node / Vite
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Real saves used for local tests: personal data, never committed
+tests/fixtures/private/
+
+# Raw wiki responses (regenerate with npm run fetch:wiki)
+.cache/
+
+# Wrangler (Cloudflare CLI) local state
+.wrangler/
+
+# Machine-specific notes for AI agents
+.agents/local.md

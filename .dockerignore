@@ -1,0 +1,17 @@
+node_modules
+dist
+.git
+.agents
+docs
+tests/fixtures/private
+*.dat
+.cache
+.wrangler
+.env
+*.env
+.env.*
+*.pem
+*.key
+id_*
+.DS_Store
+Thumbs.db
