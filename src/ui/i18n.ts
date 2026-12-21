@@ -152,6 +152,7 @@ const en = {
   errorTruncated: 'The save file looks damaged or incomplete.',
   errorUnknown: 'Could not read that file.',
   footer: 'Fan project, not affiliated with Nicalis or Edmund McMillen.',
+  sourceCode: 'Source code on GitHub',
 };
 
 export type Strings = typeof en;
@@ -308,6 +309,7 @@ const es: Strings = {
   errorTruncated: 'El save parece dañado o incompleto.',
   errorUnknown: 'No se ha podido leer el fichero.',
   footer: 'Proyecto de fans, sin relación con Nicalis ni Edmund McMillen.',
+  sourceCode: 'Código fuente en GitHub',
 };
 
 export const STRINGS: Record<Lang, Strings> = { en, es };

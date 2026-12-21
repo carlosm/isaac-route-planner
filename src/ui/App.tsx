@@ -127,6 +127,11 @@ export function App() {
         <p>
           <WikiAttribution t={t} />
         </p>
+        <p>
+          <a href="https://github.com/carlosm/isaac-route-planner" target="_blank" rel="noreferrer">
+            {t.sourceCode}
+          </a>
+        </p>
       </footer>
     </div>
   );

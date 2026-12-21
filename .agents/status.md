@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-14
+Last updated: 2026-12-21
 
 ## Done
 - Save reader for Repentance and Repentance+ (version read from the file header), `ProgressSnapshot` (schema v2, validated when read back from storage), save format documented in `docs/save-format.md`.
@@ -17,6 +17,7 @@ Last updated: 2026-12-14
 - Hover cards: wiki link (cards stay open while moving into them), kinds for non-object unlocks (pickup, golden trinkets, area, challenge, run feature, starting item).
 - Fresh-game mode: plan without a save (`emptySnapshot`); ticked steps count as unlocked (`unlockedByTicks`), so they unblock characters and update side goals and unlock chains.
 - "What is missing" section: item grid like the in-game collection page ("?" = never picked up), challenge list (done / available / locked + reward), achievement list with filter.
+- Footer link to the source code on GitHub (English and Spanish).
 - Tests: parser, stored-snapshot validation, data, route engine, unlock chains, fresh-game mode (63 tests).
 
 ## In progress
