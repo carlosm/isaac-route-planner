@@ -3,7 +3,8 @@ import routeJson from '../data/route.json';
 import type { RouteData } from '../data/route.ts';
 import { evaluateRoute, type SideState, type StepState } from '../engine/route.ts';
 import type { ProgressSnapshot } from '../parser/progress.ts';
-import type { Strings } from './i18n.ts';
+import type { Lang, Strings } from './i18n.ts';
+import { translateSection, translateSideItem, translateSidePanel, translateStep } from './route-es.ts';
 import { WikiTip, type WikiContext } from './wiki-ui.tsx';
 
 const ROUTE = routeJson as RouteData;
@@ -11,6 +12,7 @@ const NEXT_INITIAL = 3;
 const NEXT_STEP = 5;
 
 interface Props {
+  lang: Lang;
   t: Strings;
   snapshot: ProgressSnapshot;
   manual: ReadonlySet<number>;
@@ -19,7 +21,7 @@ interface Props {
   wiki: WikiContext | null;
 }
 
-export function RouteView({ t, snapshot, manual, onToggle, wiki }: Props) {
+export function RouteView({ lang, t, snapshot, manual, onToggle, wiki }: Props) {
   const [showDone, setShowDone] = useState(false);
   const [nextVisible, setNextVisible] = useState(NEXT_INITIAL);
   // Every available step in order; the "next steps" list shows the first `nextVisible`.
@@ -66,7 +68,7 @@ export function RouteView({ t, snapshot, manual, onToggle, wiki }: Props) {
         <>
           <ol className="steps next">
             {nextShown.map((s) => (
-              <StepItem key={s.step.n} t={t} s={s} onToggle={onToggle} wiki={wiki} />
+              <StepItem key={s.step.n} lang={lang} t={t} s={s} onToggle={onToggle} wiki={wiki} />
             ))}
           </ol>
           <div className="more">
@@ -114,7 +116,7 @@ export function RouteView({ t, snapshot, manual, onToggle, wiki }: Props) {
             </summary>
             <div className="side-grid">
               {shown.map((p) => (
-                <ChecklistCard key={p.panel.title} t={t} p={p} showDone={showDone} wiki={wiki} />
+                <ChecklistCard key={p.panel.title} lang={lang} t={t} p={p} showDone={showDone} wiki={wiki} />
               ))}
             </div>
             {hiddenComplete > 0 && (
@@ -129,6 +131,7 @@ export function RouteView({ t, snapshot, manual, onToggle, wiki }: Props) {
 
       {state.sections.map((sec) => {
         const visible = sec.steps.filter((s) => showDone || s.status !== 'done');
+        const secText = translateSection(sec.section.id, sec.section.title, sec.section.description, lang);
         return (
           <details
             key={sec.section.id}
@@ -137,17 +140,17 @@ export function RouteView({ t, snapshot, manual, onToggle, wiki }: Props) {
             onToggle={(e) => setSectionOpen(sec.section.id, e.currentTarget.open)}
           >
             <summary>
-              <span className="section-title">{sec.section.title}</span>
+              <span className="section-title">{secText.title}</span>
               <span className="muted small">
                 {' '}
                 {sec.done}/{sec.total}
               </span>
             </summary>
-            <p className="muted small">{sec.section.description}</p>
+            <p className="muted small">{secText.description}</p>
             {visible.length > 0 && (
               <ol className="steps">
                 {visible.map((s) => (
-                  <StepItem key={s.step.n} t={t} s={s} onToggle={onToggle} wiki={wiki} />
+                  <StepItem key={s.step.n} lang={lang} t={t} s={s} onToggle={onToggle} wiki={wiki} />
                 ))}
               </ol>
             )}
@@ -158,7 +161,7 @@ export function RouteView({ t, snapshot, manual, onToggle, wiki }: Props) {
                   {sec.side
                     .filter((p) => p.panel.notesOnly)
                     .map((p) => (
-                      <TipsCard key={p.panel.title} p={p} />
+                      <TipsCard key={p.panel.title} lang={lang} p={p} />
                     ))}
                 </div>
               </div>
@@ -183,17 +186,21 @@ export function RouteView({ t, snapshot, manual, onToggle, wiki }: Props) {
 }
 
 function StepItem({
+  lang,
   t,
   s,
   onToggle,
   wiki,
 }: {
+  lang: Lang;
   t: Strings;
   s: StepState;
   onToggle: (n: number) => void;
   wiki: WikiContext | null;
 }) {
   const { step } = s;
+  const text = translateStep(step, lang);
+  const hasNormalOnly = step.bosses.some((b, i) => b.mark && s.bossLevel[i] === 1 && b.minLevel === 1);
   const badge =
     s.status === 'done'
       ? s.autoDone
@@ -209,7 +216,7 @@ function StepItem({
     <li className={`step ${s.status}${s.blockedBy ? ' blocked' : ''}`}>
       <input
         type="checkbox"
-        aria-label={t.stepCheckbox.replace('{n}', String(step.n)).replace('{route}', step.route)}
+        aria-label={t.stepCheckbox.replace('{n}', String(step.n)).replace('{route}', text.route)}
         checked={s.status === 'done'}
         disabled={s.autoDone}
         onChange={() => onToggle(step.n)}
@@ -221,7 +228,7 @@ function StepItem({
             <span className="tag">{t.challengeLabel.replace('{n}', String(step.challenge))}</span>
           )}
           <span className="step-route">
-            {step.challenge !== null ? step.route.replace(/^Challenge #\d+ → /, '') : step.route}
+            {step.challenge !== null ? text.route.replace(/^Challenge #\d+ → /, '') : text.route}
           </span>
           {badge && <span className={`badge ${s.status}`}>{badge}</span>}
         </div>
@@ -237,14 +244,15 @@ function StepItem({
                 >
                   {s.bossDone[i] ? '✓ ' : ''}
                   {b.label}
-                  {s.bossLevel[i] === 1 && b.minLevel === 1 ? ' (N)' : ''}
+                  {s.bossLevel[i] === 1 && b.minLevel === 1 ? ' (Normal)' : ''}
                 </span>
               ) : null,
             )}
           </div>
         )}
+        {hasNormalOnly && <div className="small warn">{t.normalOnly}</div>}
 
-        {step.note && <div className="muted small">{step.note}</div>}
+        {text.note && <div className="muted small">{text.note}</div>}
         {s.blockedBy && (
           <div className="small warn">
             {t.needs} {s.blockedBy}
@@ -264,15 +272,15 @@ function StepItem({
             ))}
           </div>
         )}
-        {step.verify && (
+        {text.verify && (
           <div className="small">
             <span className="muted">{t.check}: </span>
-            {step.verify}
+            {text.verify}
           </div>
         )}
-        {step.banner && (
+        {text.banner && (
           <div className="banner small">
-            <strong>{step.banner.title}</strong> — {step.banner.text}
+            <strong>{text.banner.title}</strong> — {text.banner.text}
           </div>
         )}
       </div>
@@ -282,47 +290,53 @@ function StepItem({
 
 /** Checklist card with each goal's status from the save. */
 function ChecklistCard({
+  lang,
   t,
   p,
   showDone,
   wiki,
 }: {
+  lang: Lang;
   t: Strings;
   p: SideState;
   showDone: boolean;
   wiki: WikiContext | null;
 }) {
   const { panel } = p;
+  const panelText = translateSidePanel(panel, lang);
   const complete = p.total > 0 && p.done === p.total;
   const items = panel.items.map((item, i) => ({ item, done: p.itemDone[i] }));
   const visible = items.filter(({ done }) => showDone || done !== true);
   return (
     <article className={`side-card${complete ? ' complete' : ''}`}>
       <header className="side-card-head">
-        <h4>{panel.title}</h4>
+        <h4>{panelText.title}</h4>
         <span className={`count${complete ? ' ok' : ''}`}>
           {p.done}/{p.total}
         </span>
       </header>
-      {panel.description && <p className="side-desc">{panel.description}</p>}
+      {panelText.description && <p className="side-desc">{panelText.description}</p>}
       {visible.length === 0 ? (
         <p className="side-desc ok-text">✓ {t.allDoneShort}</p>
       ) : (
         <ul className="side-items">
-          {visible.map(({ item, done }, i) => (
-            <li key={i} className={done ? 'done' : ''}>
-              <span className={`dot${done ? ' ok' : ''}`} aria-label={done ? t.statusAuto : ''}>
-                {done ? '✓' : ''}
-              </span>
-              <span className="item-text">
-                <WikiTip t={t} ctx={wiki} achievement={item.achievements[0]}>
-                  <span className="item-label">{item.label ?? item.text}</span>
-                </WikiTip>
-                {item.detail && <span className="item-detail">{item.detail}</span>}
-              </span>
-              {item.amount && <span className="amount">{item.amount}</span>}
-            </li>
-          ))}
+          {visible.map(({ item, done }, i) => {
+            const it = translateSideItem(item, lang);
+            return (
+              <li key={i} className={done ? 'done' : ''}>
+                <span className={`dot${done ? ' ok' : ''}`} aria-label={done ? t.statusAuto : ''}>
+                  {done ? '✓' : ''}
+                </span>
+                <span className="item-text">
+                  <WikiTip t={t} ctx={wiki} achievement={item.achievements[0]}>
+                    <span className="item-label">{it.label ?? item.text}</span>
+                  </WikiTip>
+                  {it.detail && <span className="item-detail">{it.detail}</span>}
+                </span>
+                {it.amount && <span className="amount">{it.amount}</span>}
+              </li>
+            );
+          })}
         </ul>
       )}
     </article>
@@ -330,20 +344,24 @@ function ChecklistCard({
 }
 
 /** Tips card from the infographic, split into titled blocks. */
-function TipsCard({ p }: { p: SideState }) {
+function TipsCard({ lang, p }: { lang: Lang; p: SideState }) {
   const { panel } = p;
+  const panelText = translateSidePanel(panel, lang);
   return (
     <article className="side-card tips">
       <header className="side-card-head">
-        <h4>{panel.title}</h4>
+        <h4>{panelText.title}</h4>
       </header>
-      {panel.description && <p className="side-desc">{panel.description}</p>}
-      {panel.items.map((item, i) => (
-        <div key={i} className="tip">
-          {item.label && <div className="tip-label">{item.label}</div>}
-          <p className="tip-text">{item.detail}</p>
-        </div>
-      ))}
+      {panelText.description && <p className="side-desc">{panelText.description}</p>}
+      {panel.items.map((item, i) => {
+        const it = translateSideItem(item, lang);
+        return (
+          <div key={i} className="tip">
+            {it.label && <div className="tip-label">{it.label}</div>}
+            <p className="tip-text">{it.detail}</p>
+          </div>
+        );
+      })}
     </article>
   );
 }

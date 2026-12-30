@@ -113,6 +113,7 @@ export function App() {
       )}
       {snapshot && (
         <Dashboard
+          lang={lang}
           t={t}
           snapshot={snapshot}
           manual={manual}
@@ -250,6 +251,7 @@ function Upload({
 }
 
 function Dashboard({
+  lang,
   t,
   snapshot,
   manual,
@@ -257,6 +259,7 @@ function Dashboard({
   onFile,
   onClear,
 }: {
+  lang: Lang;
   t: Strings;
   snapshot: ProgressSnapshot;
   manual: ReadonlySet<number>;
@@ -301,7 +304,7 @@ function Dashboard({
       </div>
       )}
 
-      <RouteView t={t} snapshot={snapshot} manual={manual} onToggle={onToggle} wiki={wiki.ctx} />
+      <RouteView lang={lang} t={t} snapshot={snapshot} manual={manual} onToggle={onToggle} wiki={wiki.ctx} />
 
       {!simulated && <Collection t={t} snapshot={snapshot} wiki={wiki.ctx} />}
 
@@ -366,7 +369,7 @@ function MarksGrid({ t, snapshot, tainted }: { t: Strings; snapshot: ProgressSna
                   <span className="vertical">{m.name}</span>
                 </th>
               ))}
-              <th>Hard</th>
+              <th>{t.legendHard}</th>
             </tr>
           </thead>
           <tbody>
