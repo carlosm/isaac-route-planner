@@ -200,6 +200,7 @@ function StepItem({
 }) {
   const { step } = s;
   const text = translateStep(step, lang);
+  const hasNormalOnly = step.bosses.some((b, i) => b.mark && s.bossLevel[i] === 1 && b.minLevel === 1);
   const badge =
     s.status === 'done'
       ? s.autoDone
@@ -243,12 +244,13 @@ function StepItem({
                 >
                   {s.bossDone[i] ? '✓ ' : ''}
                   {b.label}
-                  {s.bossLevel[i] === 1 && b.minLevel === 1 ? ' (N)' : ''}
+                  {s.bossLevel[i] === 1 && b.minLevel === 1 ? ' (Normal)' : ''}
                 </span>
               ) : null,
             )}
           </div>
         )}
+        {hasNormalOnly && <div className="small warn">{t.normalOnly}</div>}
 
         {text.note && <div className="muted small">{text.note}</div>}
         {s.blockedBy && (
